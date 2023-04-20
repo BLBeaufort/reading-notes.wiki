@@ -1,9 +1,7 @@
-Begin with a statement addressing why this topic matters as it relates to what you are studying in this module.
-If there are no questions provided, summarize and explain this topic via an analogy from your previous work or home experience.
+1.  Begin with a statement addressing why this topic matters as it relates to what you are studying in this module.  This first module is dealing with computer operations.  The reading assigned talks about restoring your computer to an earlier date and time, called a system restore for various Windows operating systems.  There maybe a time when you need access to a particular document or software.  This read explains what system restore is and the step-by-step instructions on how to do it.  The only downfall about using system restore is all the current updates are lost and must be re-installed.
 
-
-
-
+2.  If there are no questions provided, summarize and explain this topic via an analogy from your previous work or home experience.  System restore brings me in the mind of Daylight Saving Time-in order to have the correct time, first you must know the section of the United States you live in.  Second, look up a nearby city (which for EST it is New York) and it will tell you the specific time and how many hours behind or ahead to set your time keeping devices outside of those you automatically set.  It also reminds me of using Microsoft Word.  When the system shuts down and you are in the middle of creating a document, spreadsheet or slide presentation, they have a function called "recover or Auto-recover."  It allows you to find the last document you were working on with all the most recent information entered.
 
 
 ##Things I want to know more about
+-How to set auto-recovery with Microsoft Office products
